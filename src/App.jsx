@@ -5,6 +5,8 @@ import { Container, Row, Col } from "react-bootstrap";
 
 import Layout from "./routes/Layout";
 import Home from "./components/ui/Home";
+import Tripsdata from "./components/pages/Trips";
+ import Tripdetail from "./components/pages/TripDetail";
 
 const App = () => {
   const router = createBrowserRouter([
@@ -15,10 +17,17 @@ const App = () => {
         {
           index: true,
           element: <Home />,
-        },{
+        },
+        {
           path:"trips",
-          // element:
+          element: <TripsData  />
+
+        },
+        {
+          path:"trips/:id",
+          element: <TripDetail />
         }
+        
       ],
     },
   ]);
