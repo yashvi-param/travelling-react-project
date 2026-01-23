@@ -7,7 +7,7 @@ import Layout from "./routes/Layout";
 import Home from "./components/ui/Home";
 import Tripsdata from "./components/pages/Trips";
  import Tripdetail from "./components/pages/TripDetail";
-
+ import TripsData from "./data/TripsData";
 const App = () => {
   const router = createBrowserRouter([
     {
